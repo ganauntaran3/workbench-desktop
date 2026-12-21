@@ -1,0 +1,35 @@
+{
+  "$comment": "Copy to config/workbench.json and edit. The local file is git-ignored.",
+  "user": {
+    "name": "Gana Untaran",
+    "greetingName": "Gana"
+  },
+  "journal": {
+    "calendarFrom": "2026-01",
+    "calendarTo": "2026-12",
+    "leavePattern": "leave|cuti|sick",
+    "holidayPattern": "holiday|libur|cuti bersama",
+    "placePattern": "^(home|office|wfh|wfo)$"
+  },
+  "projects": [
+    {
+      "id": "example-app",
+      "name": "Example App",
+      "short": "Example",
+      "repos": ["your-org/example-app", "your-org/example-sdk"],
+      "history": "example-app|example",
+      "description": "What this project is about, in one or two sentences.",
+      "brief": "Where to start when you pick this project up again."
+    },
+    {
+      "id": "agents-billing",
+      "name": "Billing Agent",
+      "short": "Billing",
+      "repos": ["your-org/agents-monorepo"],
+      "match": "billing",
+      "history": "billing|invoice",
+      "description": "A project that lives inside a shared repository: `match` picks its PRs by title or branch.",
+      "brief": "Read the latest review notes first."
+    }
+  ]
+}

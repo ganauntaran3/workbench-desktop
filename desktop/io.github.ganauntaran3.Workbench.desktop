@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Workbench
+Comment=Personal engineering dashboard
+Exec=workbench
+Icon=io.github.ganauntaran3.Workbench
+Terminal=false
+Categories=Development;

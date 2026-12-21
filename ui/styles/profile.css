@@ -1,0 +1,48 @@
+.profileWelcome {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: 24px;
+}
+
+.profileCard {
+  width: min(100%, 440px);
+  padding: clamp(24px, 5vw, 40px);
+}
+
+.profileCard h1 {
+  margin: 16px 0 4px;
+}
+
+.profileCard p {
+  color: var(--muted);
+}
+
+.profileForm {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.profileForm input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+
+.profileForm .primary {
+  justify-self: start;
+}
+
+.profileForm .profileError {
+  margin: 0;
+  color: var(--red);
+}
+
+.mastheadEnd .avatar {
+  border: 0;
+}
